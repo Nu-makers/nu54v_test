@@ -29,8 +29,8 @@ static struct gpio_callback button_cb_data;
 /* Timer for debouncing */
 static struct k_timer debounce_timer;
 
-/* A variable that tracks the state of whether the button is pressed */
-static volatile bool button_pressed_flag = false;
+
+
 
 /**
  * @brief A function called when the debounce timer expires
